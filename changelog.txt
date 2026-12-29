@@ -1,4 +1,11 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.1.1
+Date: 29.12.2026
+  Features:
+    - Added Artificial Nauvis soil, crafted in the biochamber from landfill, wood, bioflux and water, and unlocked with Bioflux
+    - Artificial soil can be placed on Nauvis water, landfill or natural ground, and tree seeds can be planted on it, so landfilled areas can become tree farms
+    - Trees harvested from artificial soil yield double wood (8 instead of 4), whether harvested by an agricultural tower, by hand or by robots
+---------------------------------------------------------------------------------------------------
 Version: 1.1.0
 Date: 08.11.2026
   Compatibility:

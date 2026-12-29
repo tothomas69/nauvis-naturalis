@@ -3,6 +3,8 @@ local util = require("prototypes.util")
 
 require("prototypes.item")
 require("prototypes.recipe")
+-- Artificial Nauvis soil must load after the bioflux tech edits below set its effects list,
+-- so it is required at the end of this file instead.
 
 -- Start change technologies
 if data.raw.technology["agricultural-science-pack"] then
@@ -510,3 +512,9 @@ recycling.generate_recycling_recipe(data.raw.recipe["efficiency-module-3"])
 -- Must run last — Space Age re-applies spoil_ticks during its own data-updates phase
 -- so we override it here at the end to guarantee it sticks
 util.remove_spoilage("agricultural-science-pack")
+
+-- Artificial Nauvis soil (tree-farmable tile); needs bioflux tech effects set above
+require("prototypes.artificial-soil")
+if data.raw.recipe["artificial-nauvis-soil"] then
+	recycling.generate_recycling_recipe(data.raw.recipe["artificial-nauvis-soil"])
+end
